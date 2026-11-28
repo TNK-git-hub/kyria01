@@ -438,6 +438,26 @@
             #binding-cells = <1>;
             toggle-mode = "off";
         };
+
+        pinkyShiftL: pinkyShiftL {
+            compatible = "zmk,behavior-hold-tap";
+            label = "PINKYSHIFTL";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            hold-trigger-key-positions = <34 35 36 6 7 8 9 10 18 19 20 21 22 34 35 36 37 38 44>;
+        };
+
+        pinkyShiftR: pinkyShiftR {
+            compatible = "zmk,behavior-hold-tap";
+            label = "PINKYSHIFTR";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            hold-trigger-key-positions = <1 2 3 4 5 13 14 15 16 17 25 26 27 28 29 41>;
+        };
     };
 
     combos {
@@ -2059,20 +2079,20 @@
         default_layer {
             display-name = "Default Layer";
             bindings = <
-&kp GRAVE       &num_row NUMBER_1 Q  &num_row NUMBER_2 W  &num_row NUMBER_3 E  &num_row NUMBER_4 R  &num_row N5 T                                                                                                 &num_row NUMBER_6 Y  &num_row N7 U  &num_row N8 I  &num_row N9 O  &num_row N0 P  &kp BSPC
-&kp TAB         &holdCtrlA 0 A       &holdCtrlS 0 S       &holdCtrlD 0 D       &holdCtrlF 0 F       &kp G                                                                                                         &kp H                &kp J          &kp K          &kp L          &kp SEMICOLON  &kp SQT
-&kp LEFT_SHIFT  &holdCtrlZ 0 Z       &holdCtrlX 0 X       &holdCtrlC 0 C       &holdCtrlV 0 V       &holdCtrlB 0 B           &altAndlayer  &winAndlayer  &functionLayerTap 9 BACKSLASH  &symbolLayertap 10 ENTER  &kp N                &kp M          &kp COMMA      &kp DOT        &kp FSLH       &kp RIGHT_SHIFT
-                                                                                                    &cursorLayerTap 6 MINUS  &lt 4 SPACE   &kp LCTRL     &kp RCTRL                      &kp SPACE                 &lt 11 EQUAL
+&kp GRAVE  &num_row NUMBER_1 Q        &num_row NUMBER_2 W  &num_row NUMBER_3 E  &num_row NUMBER_4 R  &num_row N5 T                                                                                                 &num_row NUMBER_6 Y  &num_row N7 U  &num_row N8 I  &num_row N9 O  &num_row N0 P                  &kp BSPC
+&kp TAB    &holdCtrlA 0 A             &holdCtrlS 0 S       &holdCtrlD 0 D       &holdCtrlF 0 F       &kp G                                                                                                         &kp H                &kp J          &kp K          &kp L          &kp SEMICOLON                  &kp SQT
+&kp LCTRL  &pinkyShiftL LEFT_SHIFT Z  &holdCtrlX 0 X       &holdCtrlC 0 C       &holdCtrlV 0 V       &holdCtrlB 0 B           &altAndlayer  &winAndlayer  &functionLayerTap 9 BACKSLASH  &symbolLayertap 10 ENTER  &kp N                &kp M          &kp COMMA      &kp DOT        &pinkyShiftR RIGHT_SHIFT FSLH  &kp RCTRL
+                                                                                                     &cursorLayerTap 6 MINUS  &lt 4 SPACE   &kp LCTRL     &kp RCTRL                      &kp SPACE                 &lt 11 EQUAL
             >;
         };
 
         MACLayer {
             display-name = "MacLayer";
             bindings = <
-&kp GRAVE       &num_row NUMBER_1 Q   &num_row NUMBER_2 W   &num_row NUMBER_3 E   &num_row NUMBER_4 R   &num_row N5 T                                                                                                      &num_row NUMBER_6 Y  &num_row N7 U  &num_row N8 I  &num_row N9 O  &num_row N0 P  &kp BSPC
-&kp TAB         &MACHoldCommandA 0 A  &MACHoldCommandS 0 S  &MACHoldCommandD 0 D  &MACHoldCommandF 0 F  &MACHoldCommandG 0 G                                                                                               &kp H                &kp J          &kp K          &kp L          &kp SEMICOLON  &kp SQT
-&kp LEFT_SHIFT  &MACHoldCommandZ 0 Z  &MACHoldCommandX 0 X  &MACHoldCommandC 0 C  &MACHoldCommandV 0 V  &MACHoldCommandB 0 B     &kp LEFT_ALT  &CommandAndLayer   &functionLayerTap 9 BACKSLASH  &symbolLayertap 10 ENTER  &kp N                &kp M          &kp COMMA      &kp DOT        &kp FSLH       &kp RIGHT_SHIFT
-                                                                                                        &cursorLayerTap 7 MINUS  &lt 4 SPACE   &MACCtrlAndLayerL  &kp RCTRL                      &kp SPACE                 &lt 11 EQUAL
+&kp GRAVE         &num_row NUMBER_1 Q        &num_row NUMBER_2 W   &num_row NUMBER_3 E   &num_row NUMBER_4 R   &num_row N5 T                                                                                                      &num_row NUMBER_6 Y  &num_row N7 U  &num_row N8 I  &num_row N9 O  &num_row N0 P                  &kp BSPC
+&kp TAB           &MACHoldCommandA 0 A       &MACHoldCommandS 0 S  &MACHoldCommandD 0 D  &MACHoldCommandF 0 F  &MACHoldCommandG 0 G                                                                                               &kp H                &kp J          &kp K          &kp L          &kp SEMICOLON                  &kp SQT
+&kp LEFT_COMMAND  &pinkyShiftL LEFT_SHIFT Z  &MACHoldCommandX 0 X  &MACHoldCommandC 0 C  &MACHoldCommandV 0 V  &MACHoldCommandB 0 B     &kp LEFT_ALT  &CommandAndLayer   &functionLayerTap 9 BACKSLASH  &symbolLayertap 10 ENTER  &kp N                &kp M          &kp COMMA      &kp DOT        &pinkyShiftR RIGHT_SHIFT FSLH  &kp RIGHT_COMMAND
+                                                                                                               &cursorLayerTap 7 MINUS  &lt 4 SPACE   &MACCtrlAndLayerL  &kp RCTRL                      &kp SPACE                 &lt 11 EQUAL
             >;
         };
 
