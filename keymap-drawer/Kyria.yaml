@@ -72,8 +72,8 @@ layers:
   - L
   - {t: ;, s: ':'}
   - {t: '''', s: '"'}
-  - $$mdi:apple-keyboard-command$$
-  - {t: Z, h: '$$mdi:apple-keyboard-shift$$'}
+  - $$mdi:apple-keyboard-shift$$
+  - {t: Z, h: '&ctrlZ'}
   - {t: X, h: '&MACCommandX'}
   - {t: C, h: '&MACCommandC'}
   - {t: V, h: '&MACCommandV'}
@@ -86,8 +86,8 @@ layers:
   - M
   - {t: ',', s: <}
   - {t: ., s: '>'}
-  - {t: /, h: '$$mdi:apple-keyboard-shift$$', s: '?'}
-  - $$mdi:apple-keyboard-command$$
+  - {t: /, s: '?'}
+  - $$mdi:apple-keyboard-shift$$
   - {t: '-', h: MacCursorlayer, s: _}
   - {t: '$$mdi:keyboard-space$$', h: mouse_control}
   - '&MACCtrlAndLayerL'
