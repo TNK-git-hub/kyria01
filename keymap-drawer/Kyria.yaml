@@ -89,7 +89,7 @@ layers:
   - {t: /, s: '?'}
   - $$mdi:apple-keyboard-shift$$
   - {t: '-', h: MacCursorlayer, s: _}
-  - {t: '$$mdi:keyboard-space$$', h: mouse_control}
+  - {t: '$$mdi:keyboard-space$$', h: MACMouseCotrol}
   - '&MACCtrlAndLayerL'
   - $$mdi:apple-keyboard-control$$
   - $$mdi:keyboard-space$$
@@ -277,7 +277,7 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
+  - {type: held}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - $$mdi:mouse-left-click-outline$$
