@@ -93,7 +93,7 @@ layers:
   - '&MACCtrlAndLayerL'
   - $$mdi:apple-keyboard-control$$
   - $$mdi:keyboard-space$$
-  - {t: '=', h: setting, s: +}
+  - {t: '=', h: MACSettingLayer, s: +}
   number_row:
   - {t: '$$mdi:transfer$$', type: trans}
   - '1'
@@ -563,7 +563,7 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
+  - {type: held}
   kbMouse:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
