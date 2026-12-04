@@ -644,7 +644,7 @@
         MACtogCursor {
             bindings = <&tog 7>;
             key-positions = <43 44>;
-            layers = <0 2 6>;
+            layers = <1 3 7>;
         };
     };
 
