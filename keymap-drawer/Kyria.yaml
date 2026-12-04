@@ -1206,3 +1206,9 @@ combos:
 - p: [44, 45]
   k: {t: MACMouseCotrol, h: toggle}
   l: [MacLayer, MACMouseCotrol]
+- p: [43, 44]
+  k: {t: cursor_layer, h: toggle}
+  l: [Default Layer, number_row, cursor_layer]
+- p: [43, 44]
+  k: {t: MacCursorlayer, h: toggle}
+  l: [Default Layer, number_row, cursor_layer]
