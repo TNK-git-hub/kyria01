@@ -634,6 +634,18 @@
             key-positions = <44 45>;
             layers = <1 5>;
         };
+
+        TogCursor {
+            bindings = <&tog 6>;
+            key-positions = <43 44>;
+            layers = <0 2 6>;
+        };
+
+        MACtogCursor {
+            bindings = <&tog 7>;
+            key-positions = <43 44>;
+            layers = <0 2 6>;
+        };
     };
 
     macros {
