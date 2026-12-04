@@ -1211,4 +1211,4 @@ combos:
   l: [Default Layer, number_row, cursor_layer]
 - p: [43, 44]
   k: {t: MacCursorlayer, h: toggle}
-  l: [Default Layer, number_row, cursor_layer]
+  l: [MacLayer, MACNumberRow, MacCursorlayer]

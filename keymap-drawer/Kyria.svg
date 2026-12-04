@@ -702,12 +702,6 @@ rect.held, rect.combo.held {
 <text x="600" y="295" class="combo tap layer-activator"><tspan style="font-size: 60%">cursor_la…</tspan></text>
 </a><text x="600" y="306" class="combo hold">toggle</text>
 </g>
-<g class="combo combopos-22">
-<rect rx="6" ry="6" x="586" y="282" width="28" height="26" class="combo"/>
-<a href="#MacCursorlayer">
-<text x="600" y="295" class="combo tap layer-activator"><tspan style="font-size: 60%">MacCursor…</tspan></text>
-</a><text x="600" y="306" class="combo hold">toggle</text>
-</g>
 </g>
 </g>
 <g transform="translate(40, 412)" class="layer-MacLayer">
@@ -1074,6 +1068,12 @@ rect.held, rect.combo.held {
 <text x="657" y="260" class="combo tap layer-activator"><tspan style="font-size: 60%">MACMouseC…</tspan></text>
 </a><text x="657" y="271" class="combo hold">toggle</text>
 </g>
+<g class="combo combopos-16">
+<rect rx="6" ry="6" x="586" y="282" width="28" height="26" class="combo"/>
+<a href="#MacCursorlayer">
+<text x="600" y="295" class="combo tap layer-activator"><tspan style="font-size: 60%">MacCursor…</tspan></text>
+</a><text x="600" y="306" class="combo hold">toggle</text>
+</g>
 </g>
 </g>
 <g transform="translate(40, 825)" class="layer-number_row">
@@ -1420,12 +1420,6 @@ rect.held, rect.combo.held {
 <text x="600" y="295" class="combo tap layer-activator"><tspan style="font-size: 60%">cursor_la…</tspan></text>
 </a><text x="600" y="306" class="combo hold">toggle</text>
 </g>
-<g class="combo combopos-18">
-<rect rx="6" ry="6" x="586" y="282" width="28" height="26" class="combo"/>
-<a href="#MacCursorlayer">
-<text x="600" y="295" class="combo tap layer-activator"><tspan style="font-size: 60%">MacCursor…</tspan></text>
-</a><text x="600" y="306" class="combo hold">toggle</text>
-</g>
 </g>
 </g>
 <g transform="translate(40, 1237)" class="layer-MACNumberRow">
@@ -1739,6 +1733,12 @@ rect.held, rect.combo.held {
 <path d="M702,182 l-63,77" class="combo"/>
 <rect rx="6" ry="6" x="688" y="169" width="28" height="26" class="combo enter"/>
 <use href="#mdi:keyboard-return" xlink:href="#mdi:keyboard-return" x="693" y="173" height="18" width="18.0" class="combo enter tap glyph mdi:keyboard-return"/>
+</g>
+<g class="combo combopos-12">
+<rect rx="6" ry="6" x="586" y="282" width="28" height="26" class="combo"/>
+<a href="#MacCursorlayer">
+<text x="600" y="295" class="combo tap layer-activator"><tspan style="font-size: 60%">MacCursor…</tspan></text>
+</a><text x="600" y="306" class="combo hold">toggle</text>
 </g>
 </g>
 </g>
@@ -2582,12 +2582,6 @@ rect.held, rect.combo.held {
 <text x="600" y="295" class="combo tap layer-activator"><tspan style="font-size: 60%">cursor_la…</tspan></text>
 </a><text x="600" y="306" class="combo hold">toggle</text>
 </g>
-<g class="combo combopos-7">
-<rect rx="6" ry="6" x="586" y="282" width="28" height="26" class="combo"/>
-<a href="#MacCursorlayer">
-<text x="600" y="295" class="combo tap layer-activator"><tspan style="font-size: 60%">MacCursor…</tspan></text>
-</a><text x="600" y="306" class="combo hold">toggle</text>
-</g>
 </g>
 </g>
 <g transform="translate(40, 2886)" class="layer-MacCursorlayer">
@@ -2849,6 +2843,12 @@ rect.held, rect.combo.held {
 <path d="M702,182 l-63,77" class="combo"/>
 <rect rx="6" ry="6" x="688" y="169" width="28" height="26" class="combo enter"/>
 <use href="#mdi:keyboard-return" xlink:href="#mdi:keyboard-return" x="693" y="173" height="18" width="18.0" class="combo enter tap glyph mdi:keyboard-return"/>
+</g>
+<g class="combo combopos-5">
+<rect rx="6" ry="6" x="586" y="282" width="28" height="26" class="combo"/>
+<a href="#MacCursorlayer">
+<text x="600" y="295" class="combo tap layer-activator"><tspan style="font-size: 60%">MacCursor…</tspan></text>
+</a><text x="600" y="306" class="combo hold">toggle</text>
 </g>
 </g>
 </g>
