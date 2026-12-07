@@ -332,8 +332,9 @@
             bindings = <&MACCommandA>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <300>;
+            tapping-term-ms = <200>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <150>;
         };
 
         MACHoldCommandZ: MACHoldCommandZ {
@@ -342,8 +343,9 @@
             bindings = <&MACCommandZ>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <300>;
+            tapping-term-ms = <200>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <150>;
         };
 
         MACHoldCommandS: MACHoldCommandS {
@@ -352,8 +354,9 @@
             bindings = <&MACCommandS>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <300>;
+            tapping-term-ms = <200>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <150>;
         };
 
         MACHoldCommandX: MACHoldCommandX {
@@ -362,8 +365,9 @@
             bindings = <&MACCommandX>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <300>;
+            tapping-term-ms = <200>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <150>;
         };
 
         MACHoldCommandD: MACHoldCommandD {
@@ -372,8 +376,9 @@
             bindings = <&MACCommandD>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <300>;
+            tapping-term-ms = <200>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <150>;
         };
 
         MACHoldCommandC: MACHoldCommandC {
@@ -382,8 +387,9 @@
             bindings = <&MACCommandC>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <300>;
+            tapping-term-ms = <200>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <150>;
         };
 
         MACHoldCommandF: MACHoldCommandF {
@@ -392,8 +398,9 @@
             bindings = <&MACCommandF>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <300>;
+            tapping-term-ms = <200>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <150>;
         };
 
         MACHoldCommandV: MACHoldCommandV {
@@ -402,8 +409,9 @@
             bindings = <&MACCommandV>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <300>;
+            tapping-term-ms = <200>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <150>;
         };
 
         MACHoldCommandG: MACHoldCommandG {
@@ -412,8 +420,9 @@
             bindings = <&MACCommandG>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <300>;
+            tapping-term-ms = <200>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <150>;
         };
 
         MACHoldCommandB: MACHoldCommandB {
@@ -422,8 +431,9 @@
             bindings = <&MACCommandB>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <300>;
+            tapping-term-ms = <200>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <150>;
         };
 
         ToggleOnOnly: ToggleOnOnly {
