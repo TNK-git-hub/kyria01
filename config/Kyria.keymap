@@ -167,7 +167,7 @@
             #binding-cells = <2>;
             tapping-term-ms = <300>;
             flavor = "tap-preferred";
-            require-prior-idle-ms = <150>;
+            require-prior-idle-ms = <300>;
         };
 
         shiftCtrlTapDance: shiftCtrlTapDance {
@@ -335,7 +335,7 @@
             #binding-cells = <2>;
             tapping-term-ms = <300>;
             flavor = "tap-preferred";
-            require-prior-idle-ms = <150>;
+            require-prior-idle-ms = <300>;
         };
 
         MACHoldCommandZ: MACHoldCommandZ {
